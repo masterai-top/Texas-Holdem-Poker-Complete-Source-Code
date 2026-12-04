@@ -26,9 +26,11 @@
 
 公開程式涵蓋玩家/座位、大小盲、底牌與公牌、下注池、牌譜、保險及等待隊列；C++ 服務端包含遊戲服務、GMServer、Tars 介面、計時器與 MySQL 操作；客戶端資源包含 Unity prefab 及 Lua 網路、資源、音訊與卡牌工具。
 
-## 聯絡與核驗
+## 聯絡
 
 - Telegram：[@xuzongbin001](https://t.me/xuzongbin001)
+
+  
 - Email：[masterai918@gmail.com](mailto:masterai918@gmail.com)
 
 請說明需要核驗的客戶端、伺服器、資料庫、賽事或部署範圍。
