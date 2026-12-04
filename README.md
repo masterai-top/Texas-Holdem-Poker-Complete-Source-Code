@@ -48,9 +48,10 @@
 - [繁體中文](https://masterai-top.github.io/Texas-Holdem-Poker-Complete-Source-Code/zh-tw/)
 - [English](https://masterai-top.github.io/Texas-Holdem-Poker-Complete-Source-Code/en/)
 
-## 联系与项目核验
+## 联系方式
 
 - Telegram：[@xuzongbin001](https://t.me/xuzongbin001)
+- 
 - Email：[masterai918@gmail.com](mailto:masterai918@gmail.com)
 
 联系时请说明需要核验的客户端、服务端、数据库、赛事或部署范围。
